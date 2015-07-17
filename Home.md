@@ -5,7 +5,8 @@
 This library is a Adafruit’s libraries for TFT
 changed  to works with SPFD5408 controller of cheap TFT 2.4 Shield
 
-I moved the libraries GFX, TFTLCD and Touch for one library, the SPFD5408
+I moved the libraries GFX, TFTLCD and Touch for one library, the SPFD5408.
+
 I did this to facilitate installation , minimize problems due to duplicate libraries and enable use the original Adafruit for other projects with other TFT
 
 ##Attention!
